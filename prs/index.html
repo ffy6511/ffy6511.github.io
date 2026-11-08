@@ -151,6 +151,291 @@ const navHighlight = true;
     overflow-y-auto flex flex-col gap-5
     w-90% max-h-80vh py-4 px-6 rounded-lg
   bg-[var(--c-bg)] shadow-custom_0_0_10_0 text-[var(--c-text)]"><ul><li class="block py-3 border-b b-[var(--c-scrollbar)] leading-6"><a class="op-60 no-underline hover:op-100 block op-50! op-transition" href="/blog/" title="Blog" aria-label="Blog" aria-current="false"><span>Blog</span></a></li><li class="block py-3 border-b b-[var(--c-scrollbar)] leading-6"><a class="op-60 no-underline hover:op-100 block op-50! op-transition" href="/projects/" title="Projects" aria-label="Projects" aria-current="false"><span>Projects</span></a></li><li class="block py-3 border-b b-[var(--c-scrollbar)] leading-6"><a class="op-60 no-underline hover:op-100 block op-50! op-transition" href="/photos/" title="Photos" aria-label="Photos" aria-current="false"><span>Photos</span></a></li><li class="block py-3 border-b b-[var(--c-scrollbar)] leading-6"><a class="op-60 no-underline hover:op-100 block op-50! op-transition" href="/shorts/" title="Shorts" aria-label="Shorts" aria-current="false"><span>Shorts</span></a></li></ul><div class="flex justify-center items-center gap-4"><a class="op-60 no-underline hover:op-100 block op-50! op-transition" href="https://github.com/ffy6511" title="Junhao Zhuo on GitHub" aria-label="Junhao Zhuo on GitHub" rel="noopener noreferrer me" target="_blank"><div class="i-uil-github-alt"></div></a><a class="op-60 no-underline hover:op-100 op-transition op-50!" href="/rss.xml" title="RSS feed" aria-label="RSS feed" rel="noopener noreferrer" target="_blank"><div u-i-lucide-rss></div></a></div></div><script type="module" src="/_astro/NavSwitch.astro_astro_type_script_index_0_lang.By6UfBvf.js"></script></nav></header></div><script type="module">var e;document.addEventListener(`astro:page-load`,()=>{e?.();let t=document.getElementById(`nav-origin`),n=document.getElementById(`site-nav`);if(!t||!n)return;for(let e of n.querySelectorAll(`#nav-panel, #search-panel`))t.after(e);let r=Math.max(0,window.scrollY),i=0,a=0,o=0,s,c=()=>{clearTimeout(s),s=void 0,delete n.dataset.animated,n.dataset.state=`top`},l=()=>{if(n.dataset.state===`returning`)return;let e=Number.parseFloat(getComputedStyle(n).transitionDuration)*1e3;if(n.dataset.state!==`float`||!e){c();return}n.dataset.state=`returning`,s=setTimeout(c,e)},u=()=>{r=Math.max(0,window.scrollY),i=0,a=0},d=()=>{c(),t.style.height=`${n.getBoundingClientRect().height}px`,t.getBoundingClientRect().bottom<=0&&(n.dataset.state=`hidden`),u()},f=()=>{o=0;let e=Math.max(0,Math.min(window.scrollY,document.documentElement.scrollHeight-window.innerHeight)),c=e-r;if(r=e,t.getBoundingClientRect().bottom>0){l(),i=0,a=0;return}n.dataset.state===`returning`&&(clearTimeout(s),s=void 0,n.dataset.state=`hidden`),n.dataset.state===`top`&&(n.dataset.state=`hidden`,i=0,a=0);let u=Math.sign(c);u&&(a=u===i?a+Math.abs(c):Math.abs(c),i=u,!(a<6)&&(i<0&&(n.dataset.animated=``),n.dataset.state=i<0?`float`:`hidden`))},p=()=>{o||=requestAnimationFrame(f)};d(),window.addEventListener(`scroll`,p,{passive:!0}),window.addEventListener(`resize`,d),e=()=>{clearTimeout(s),cancelAnimationFrame(o),window.removeEventListener(`scroll`,p),window.removeEventListener(`resize`,d)}}),document.addEventListener(`astro:before-swap`,()=>e?.());</script><!-- Main --><main id="main" class="px-7 py-10"><!-- Content --><header class="prose mx-auto mb-8 text-center"><h1>Pull Requests</h1><p class="mt--4! op-50 italic">Pull requests I have opened</p></header><div class="mx-auto max-w-[65ch]"><div class="flex flex-col gap-8 lt-sm:gap-6"><details class="github-row slide-enter flex flex-col" style="--enter-stage:0"><summary class="flex items-center gap-4 lt-sm:gap-2 cursor-pointer [&amp;::-webkit-details-marker]:hidden"><div class="flex-none relative"><img class="size-11 lt-sm:size-10 border mt-0.2 border-gray-100 dark:border-gray-800
+            rounded-lg" src="https://github.com/poco-ai.png" alt="poco-ai/Agentero"></div><div class="flex-1 flex justify-between items-center gap-2 min-w-0"><div class="flex flex-col gap-0.5 min-w-0"><a class="op-60 no-underline hover:op-100 github-underline op-100! flex items-center gap-1.5 text-4.4 lt-sm:text-3.9" href="https://github.com/poco-ai/Agentero/pull/1007" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank"><span u-i-bx-git-merge class="text-purple-500 dark:text-purple-400 size-4.5 lt-sm:size-4 shrink-0"></span><span class="truncate">feat(agent): add themeable read-only OpenUI blocks</span></a><div class="flex items-center text-sm lt-sm:text-3.2"><a class="op-60 no-underline hover:op-100 op-transition truncate" href="https://github.com/poco-ai/Agentero" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank">poco-ai/Agentero</a></div></div><div class="shrink-0 flex flex-col items-end gap-0.6"><a class="op-60 no-underline hover:op-100 github-underline op-100! font-mono text-4.2 lt-sm:text-3.6" href="https://github.com/poco-ai/Agentero/pull/1007" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank"><span>#1007</span></a><time class="op-60 text-sm lt-sm:text-3.2" datetime="2026-11-08T12:24:38Z" title="2026-11-08T12:24:38Z">Nov 8</time></div></div></summary><div class="prose
+      [&amp;.prose&gt;:first-child]:mt-[1.6em] [&amp;.prose&gt;:last-child]:mb-[1.25em]
+      [&amp;.prose_h1]:text-1em [&amp;.prose_h1]:lt-sm:text-sm
+      [&amp;.prose_h2]:text-1em [&amp;.prose_h2]:lt-sm:text-sm
+      [&amp;.prose_h3]:text-1em [&amp;.prose_h3]:lt-sm:text-sm
+      [&amp;.prose_h4]:text-1em [&amp;.prose_h4]:lt-sm:text-sm
+      [&amp;.prose_h5]:text-1em [&amp;.prose_h5]:lt-sm:text-sm
+      [&amp;.prose_h5_a]:text-[0.875em]
+      [&amp;.prose_li]:lt-sm:text-sm"><h2 dir="auto">摘要</h2>
+<p dir="auto">实现 <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6269334737" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/1001" data-hovercard-type="issue" data-hovercard-url="/poco-ai/Agentero/issues/1001/hovercard" href="https://github.com/poco-ai/Agentero/issues/1001">#1001</a> 的只读 OpenUI Lang 结构化 UI 块：助手回复里行首独立的 <code class="notranslate">openui-lang</code> 围栏会按固定目录解析成 21 个只读组件；本轮同时把块内样式接到系统主题 token，并修复图表在 320px Agent 侧栏中不可读的问题。</p>
+<p dir="auto"><span class="issue-keyword tooltipped tooltipped-se" aria-label="This pull request closes issue #1001.">Closes</span> <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6269334737" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/1001" data-hovercard-type="issue" data-hovercard-url="/poco-ai/Agentero/issues/1001/hovercard" href="https://github.com/poco-ai/Agentero/issues/1001">#1001</a></p>
+<h2 dir="auto">类型</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> feat：新功能</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Incomplete task"> fix：修复</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> ui：界面</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Incomplete task"> refactor</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Incomplete task"> docs</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Incomplete task"> chore / ci / test</li>
+</ul>
+<h2 dir="auto">场景</h2>
+<p dir="auto">Agent 回复此前统一走 Markdown。论文对比、指标、证据关系、figure / section 引用用纯文本表达会退化成长段落，也无法复用表格复制或 PDF fragment 跳转。本 PR 提供受控的声明式语法，而不是允许任意 HTML：</p>
+<ul dir="auto">
+<li><strong>解析与校验</strong>：固定版本 <code class="notranslate">@openuidev/lang-core</code> 做流式解析；Zod catalog 是组件签名、JSON Schema、形状校验和 generated artifacts 的单一源。未知组件、非法参数、超限数据、未闭合围栏都回退源码并显示短原因。</li>
+<li><strong>渲染</strong>：21 个只读组件，覆盖布局、文本 / 状态、数据、论文阅读和流程；<code class="notranslate">Table</code> 复用 <code class="notranslate">PlainTable</code>，<code class="notranslate">Text</code> 复用 <code class="notranslate">MarkdownSurface</code>，图表是主题 token 自绘 SVG，不引入图表库。</li>
+<li><strong>数据与回放</strong>：源码始终保留在 <code class="notranslate">AgentPart.text</code>；复制、导出、历史回放走同一条文本路径。用户消息、推理、工具输出和代码块内部的围栏不识别。</li>
+<li><strong>Agent 指引</strong>：完整目录和签名生成到 bundled skill，新 Vault 自动播种；Host <code class="notranslate">build_prompt</code> 只注入短指针，避免 system prompt 随组件数量线性增长。<code class="notranslate">AGENT_OPENUI_BLOCKS_ENABLED</code> 可整体关闭回退纯 Markdown。</li>
+<li><strong>样式收敛</strong>：<code class="notranslate">success</code> / <code class="notranslate">warning</code> 使用新增的 <code class="notranslate">--success</code> / <code class="notranslate">--warning</code>（明暗两套），<code class="notranslate">info</code> / <code class="notranslate">danger</code> 复用 <code class="notranslate">--primary</code> / <code class="notranslate">--destructive</code>；圆角按 <code class="notranslate">Card</code> xl → 内嵌表面 lg → 胶囊 / 行 md 分层，全部从 <code class="notranslate">--radius</code> 派生。图表按容器宽度生成 viewBox，补 y 轴刻度并对稠密标签抽稀。</li>
+</ul>
+<h2 dir="auto">截图</h2>
+<p dir="auto">先创建不含图片的 PR，再将前后对比上传到评论区。</p>
+<p dir="auto">截图评论链接：<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6270877838" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/1007" data-hovercard-type="pull_request" data-hovercard-url="/poco-ai/Agentero/pull/1007/hovercard?comment_id=6721453781&amp;comment_type=issue_comment" href="https://github.com/poco-ai/Agentero/pull/1007#issuecomment-6721453781">#1007 (comment)</a></p>
+<h2 dir="auto">Demo</h2>
+<p dir="auto">不适用（只读 UI 块，无交互路径；亮 / 暗主题与 320px 窄栏效果见截图评论）。</p>
+<h2 dir="auto">自查清单</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 本地 pre-commit 通过（未使用 <code class="notranslate">--no-verify</code>）</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 前端 <code class="notranslate">pnpm lint</code>、<code class="notranslate">pnpm typecheck</code>、<code class="notranslate">pnpm test</code>；Rust <code class="notranslate">cargo fmt --check</code>、<code class="notranslate">cargo clippy</code>、<code class="notranslate">cargo test</code></li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> CI 全绿（PR 创建后确认）</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> UI 文案已走 <code class="notranslate">t()</code> 并同步 <code class="notranslate">zh-CN</code> 翻译（本次无新增文案）</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 相关文档已更新（<code class="notranslate">docs/frontend/agent.md</code>）</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 手动验证：临时预览页在 320 / 420 / 744px，亮暗两套主题下检查</li>
+</ul></div></details><details class="github-row slide-enter flex flex-col" style="--enter-stage:1"><summary class="flex items-center gap-4 lt-sm:gap-2 cursor-pointer [&amp;::-webkit-details-marker]:hidden"><div class="flex-none relative"><img class="size-11 lt-sm:size-10 border mt-0.2 border-gray-100 dark:border-gray-800
+            rounded-lg" src="https://github.com/poco-ai.png" alt="poco-ai/Agentero"></div><div class="flex-1 flex justify-between items-center gap-2 min-w-0"><div class="flex flex-col gap-0.5 min-w-0"><a class="op-60 no-underline hover:op-100 github-underline op-100! flex items-center gap-1.5 text-4.4 lt-sm:text-3.9" href="https://github.com/poco-ai/Agentero/pull/978" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank"><span u-i-bx-git-merge class="text-purple-500 dark:text-purple-400 size-4.5 lt-sm:size-4 shrink-0"></span><span class="truncate">feat(pdf): persistent reflow caches, settings cleanup, and native translated-page rendering</span></a><div class="flex items-center text-sm lt-sm:text-3.2"><a class="op-60 no-underline hover:op-100 op-transition truncate" href="https://github.com/poco-ai/Agentero" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank">poco-ai/Agentero</a></div></div><div class="shrink-0 flex flex-col items-end gap-0.6"><a class="op-60 no-underline hover:op-100 github-underline op-100! font-mono text-4.2 lt-sm:text-3.6" href="https://github.com/poco-ai/Agentero/pull/978" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank"><span>#978</span></a><time class="op-60 text-sm lt-sm:text-3.2" datetime="2026-11-07T10:34:15Z" title="2026-11-07T10:34:15Z">Nov 7</time></div></div></summary><div class="prose
+      [&amp;.prose&gt;:first-child]:mt-[1.6em] [&amp;.prose&gt;:last-child]:mb-[1.25em]
+      [&amp;.prose_h1]:text-1em [&amp;.prose_h1]:lt-sm:text-sm
+      [&amp;.prose_h2]:text-1em [&amp;.prose_h2]:lt-sm:text-sm
+      [&amp;.prose_h3]:text-1em [&amp;.prose_h3]:lt-sm:text-sm
+      [&amp;.prose_h4]:text-1em [&amp;.prose_h4]:lt-sm:text-sm
+      [&amp;.prose_h5]:text-1em [&amp;.prose_h5]:lt-sm:text-sm
+      [&amp;.prose_h5_a]:text-[0.875em]
+      [&amp;.prose_li]:lt-sm:text-sm"><h2 dir="auto">摘要</h2>
+<p dir="auto">全文翻译引入两级持久化缓存（RFC <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6257053066" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/975" data-hovercard-type="issue" data-hovercard-url="/poco-ai/Agentero/issues/975/hovercard" href="https://github.com/poco-ai/Agentero/issues/975">#975</a>）：<strong>字符级 IR</strong>（跳过重启后的 PDFium 逐页重抽）与<strong>整篇构建结果 final</strong>（跳过去字、公式片段抽取、完整 CJK 字体嵌入与 pdf-lib 序列化），键覆盖 PDF/layout 内容、实际译文、字体与管线版本，含淘汰与规范化；设置 → 关于的「翻译缓存」提供占用展示、打开缓存目录与一键清理；两类缓存的落盘还可在 <strong>设置 → 翻译 → 缓存</strong> 中分别开关（IR 默认开、final 默认关）。实测 14 页论文重启后 prepare 3.1s → ~0.13s、final 5.5s → ~0。</p>
+<p dir="auto">同时修复译文页显示清晰度（<span class="issue-keyword tooltipped tooltipped-se" aria-label="This pull request closes issue #981.">Fixes</span> <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6258754184" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/981" data-hovercard-type="issue" data-hovercard-url="/poco-ai/Agentero/issues/981/hovercard" href="https://github.com/poco-ai/Agentero/issues/981">#981</a>）：完成后把译文 PDF 以隐藏文档注册，译文页改由与原文页相同的 <code class="notranslate">AgenteroRenderLayer</code> 按显示尺寸/DPR 渲染，缩放自动重渲，不再拉伸固定预览图。</p>
+<p dir="auto">其中「隐藏译文时保留翻译结果」提交 cherry-pick 自 <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6256167292" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/968" data-hovercard-type="pull_request" data-hovercard-url="/poco-ai/Agentero/pull/968/hovercard" href="https://github.com/poco-ai/Agentero/pull/968">#968</a>（作者 <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Aschenbath/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Aschenbath">@Aschenbath</a>），Refs <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6175835422" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/925" data-hovercard-type="issue" data-hovercard-url="/poco-ai/Agentero/issues/925/hovercard" href="https://github.com/poco-ai/Agentero/issues/925">#925</a>（关闭留给上游 <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6256167292" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/968" data-hovercard-type="pull_request" data-hovercard-url="/poco-ai/Agentero/pull/968/hovercard" href="https://github.com/poco-ai/Agentero/pull/968">#968</a>）。</p>
+<h2 dir="auto">类型</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> feat：新功能</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> fix：修复</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> ui：界面</li>
+</ul>
+<h2 dir="auto">场景</h2>
+<p dir="auto">重启应用后再次点击「全文翻译」，此前每次都要重新执行 PDFium 逐页 IR 抽取（~3.1s）与整篇 PDF 重建（~5.5s+），译文明明已有缓存却要等几十秒。本 PR 将源几何 IR 与最终译文 PDF 分别持久化到应用缓存目录（不进 vault），键未变化时直接复用；单页翻译优先读 <code class="notranslate">layout-translate.json</code>，隐藏/恢复页面不再丢弃结果（<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6256167292" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/968" data-hovercard-type="pull_request" data-hovercard-url="/poco-ai/Agentero/pull/968/hovercard" href="https://github.com/poco-ai/Agentero/pull/968">#968</a> 语义）。缓存磁盘占用有上界（IR 每篇 ≤96 文件、final 每篇保留最新 2 份），并在设置面板提供占用展示与批量清理。</p>
+<h2 dir="auto">缓存开关（可选）</h2>
+<p dir="auto">两类缓存都可在 <strong>设置 → 翻译 → 缓存</strong> 中单独开关，默认策略不同：</p>
+<ul dir="auto">
+<li><strong>重排 IR</strong>：默认开。缓存体积小，重启后跳过 PDFium 逐页抽取。</li>
+<li><strong>译文 PDF（final）</strong>：默认关，单篇约 25 MB；需要重启后直接复用再开启。</li>
+</ul>
+<p dir="auto">开关只停止<strong>新增写盘</strong>：已写入的缓存仍会被读取复用，关闭不会让已有缓存失效；要释放空间走「关于 → 翻译缓存 → 清除缓存」。同处提供「还原默认」。</p>
+<p dir="auto">提交拆分：</p>
+<ol dir="auto">
+<li><code class="notranslate">feat(pdf)</code>: 字符 IR 持久化缓存</li>
+<li><code class="notranslate">perf(pdf)</code>: 整篇构建结果缓存</li>
+<li><code class="notranslate">perf(pdf)</code>: 收敛为仅缓存 final（逐页预览每页嵌全量字体 ~20 MB，不落盘）+ 规范化键 + 每篇保留最新 2 份</li>
+<li><code class="notranslate">fix(pdf)</code>: 修复隐藏触发的重建与 30s 引擎回收竞态（RPC 永不 settle 卡死串行队列）</li>
+<li><code class="notranslate">fix(pdf)</code>: cherry-pick <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6256167292" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/968" data-hovercard-type="pull_request" data-hovercard-url="/poco-ai/Agentero/pull/968/hovercard" href="https://github.com/poco-ai/Agentero/pull/968">#968</a></li>
+<li><code class="notranslate">feat(settings)</code>: 翻译缓存占用展示与清理</li>
+<li><code class="notranslate">fix(pdf)</code>: final 缓存改存裸 PDF，可直接打开（兼容旧 gzip 条目）</li>
+<li><code class="notranslate">fix(pdf)</code>: 译文页改走与原文页相同的渲染层（<span class="issue-keyword tooltipped tooltipped-se" aria-label="This pull request closes issue #981.">Fixes</span> <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6258754184" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/981" data-hovercard-type="issue" data-hovercard-url="/poco-ai/Agentero/issues/981/hovercard" href="https://github.com/poco-ai/Agentero/issues/981">#981</a>）</li>
+<li><code class="notranslate">feat(settings)</code>: 缓存写入开关（IR 默认开、final 默认关）、打开缓存文件夹与还原默认</li>
+</ol>
+<h2 dir="auto">截图（UI / 功能改动必填）</h2>
+<ol dir="auto">
+<li>设置页-关于: 新增翻译缓存的面板, 可一键清理:</li>
+</ol>
+<a target="_blank" rel="noopener noreferrer" href="https://private-user-images.githubusercontent.com/149462471/698469311-a6486127-d2c0-4e09-b656-3a8f20521b60.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQxNTkwODcsIm5iZiI6MTc5NDE1ODc4NywicGF0aCI6Ii8xNDk0NjI0NzEvNjk4NDY5MzExLWE2NDg2MTI3LWQyYzAtNGUwOS1iNjU2LTNhOGYyMDUyMWI2MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwOFQxNzI2MjdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yMmZhZTJhMTUzNWE4MTdjNTViZjVhNjFmOTNhYWJlNWZhNTc2ZjdlMzkxZmRjMmFiYmQxZGZhNDdkMmNkM2VlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.6bw4uA3pYPjHHs0zAju22gKaNWYb8ykq5tV5jOMqo-Q"><img width="713" height="252" alt="image" src="https://private-user-images.githubusercontent.com/149462471/698469311-a6486127-d2c0-4e09-b656-3a8f20521b60.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQxNTkwODcsIm5iZiI6MTc5NDE1ODc4NywicGF0aCI6Ii8xNDk0NjI0NzEvNjk4NDY5MzExLWE2NDg2MTI3LWQyYzAtNGUwOS1iNjU2LTNhOGYyMDUyMWI2MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwOFQxNzI2MjdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yMmZhZTJhMTUzNWE4MTdjNTViZjVhNjFmOTNhYWJlNWZhNTc2ZjdlMzkxZmRjMmFiYmQxZGZhNDdkMmNkM2VlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.6bw4uA3pYPjHHs0zAju22gKaNWYb8ykq5tV5jOMqo-Q" style="max-width: 100%; height: auto; max-height: 252px;; aspect-ratio: 713 / 252; background-color: var(--bgColor-muted); border-radius: 6px" class="js-gh-image-fallback"></a>
+<ol start="2" dir="auto">
+<li>设置页-翻译: 新增缓存类型的控制,默认只保留轻量级的 IR 缓存文件:</li>
+</ol>
+<a target="_blank" rel="noopener noreferrer" href="https://private-user-images.githubusercontent.com/149462471/698478348-51102527-260e-4948-af53-05cab206fddb.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQxNTkwODcsIm5iZiI6MTc5NDE1ODc4NywicGF0aCI6Ii8xNDk0NjI0NzEvNjk4NDc4MzQ4LTUxMTAyNTI3LTI2MGUtNDk0OC1hZjUzLTA1Y2FiMjA2ZmRkYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwOFQxNzI2MjdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04NDcwZWRhNTg2MDExZjY4M2Q4ZDlmZTk3YzA4YTRmNGNkNzUxYjNmNTE2NTlkOWJiM2I5MWRlMjk3NjBiYzVmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.JDYniB6G0RUwBKw9JcolbevYUeaufJmDm3lBn5zaI2E"><img width="696" height="207" alt="image" src="https://private-user-images.githubusercontent.com/149462471/698478348-51102527-260e-4948-af53-05cab206fddb.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQxNTkwODcsIm5iZiI6MTc5NDE1ODc4NywicGF0aCI6Ii8xNDk0NjI0NzEvNjk4NDc4MzQ4LTUxMTAyNTI3LTI2MGUtNDk0OC1hZjUzLTA1Y2FiMjA2ZmRkYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwOFQxNzI2MjdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04NDcwZWRhNTg2MDExZjY4M2Q4ZDlmZTk3YzA4YTRmNGNkNzUxYjNmNTE2NTlkOWJiM2I5MWRlMjk3NjBiYzVmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.JDYniB6G0RUwBKw9JcolbevYUeaufJmDm3lBn5zaI2E" style="max-width: 100%; height: auto; max-height: 207px;; aspect-ratio: 696 / 207; background-color: var(--bgColor-muted); border-radius: 6px" class="js-gh-image-fallback"></a>
+<h2 dir="auto">Demo（feat 必填）</h2>
+<p dir="auto">创建缓存文件之后, 切换译文无延时:</p>
+<details open="" class="details-reset border rounded-2">
+  <summary class="tmp-px-3 py-2">
+    <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-device-camera-video">
+    <path d="M16 3.75v8.5a.75.75 0 0 1-1.136.643L11 10.575v.675A1.75 1.75 0 0 1 9.25 13h-7.5A1.75 1.75 0 0 1 0 11.25v-6.5C0 3.784.784 3 1.75 3h7.5c.966 0 1.75.784 1.75 1.75v.675l3.864-2.318A.75.75 0 0 1 16 3.75Zm-6.5 1a.25.25 0 0 0-.25-.25h-7.5a.25.25 0 0 0-.25.25v6.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-6.5ZM11 8.825l3.5 2.1v-5.85l-3.5 2.1Z"></path>
+</svg>
+    <span class="m-1">export-1794054269290.mp4</span>
+    <span class="dropdown-caret"></span>
+  </summary>
+
+  <video src="https://private-user-images.githubusercontent.com/149462471/698469060-b90c72ac-516e-4a70-bb27-2f0450c950dc.mp4?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQxNTkwODcsIm5iZiI6MTc5NDE1ODc4NywicGF0aCI6Ii8xNDk0NjI0NzEvNjk4NDY5MDYwLWI5MGM3MmFjLTUxNmUtNGE3MC1iYjI3LTJmMDQ1MGM5NTBkYy5tcDQ_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwOFQxNzI2MjdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zODU5YjU5N2I2MmYwOGVlNjlhYmNiMzQyNTlkYWVkMWE1OTU3MDY1ZDQ0YjExYzhjZGM5ZWMzNmM2MmFkODQ3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9dmlkZW8lMkZtcDQifQ.cpigDV8bLboQmQ1Bz94awA3UAPtcWpQ9CSeWOkBx1Pg" data-canonical-src="https://private-user-images.githubusercontent.com/149462471/698469060-b90c72ac-516e-4a70-bb27-2f0450c950dc.mp4?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQxNTkwODcsIm5iZiI6MTc5NDE1ODc4NywicGF0aCI6Ii8xNDk0NjI0NzEvNjk4NDY5MDYwLWI5MGM3MmFjLTUxNmUtNGE3MC1iYjI3LTJmMDQ1MGM5NTBkYy5tcDQ_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwOFQxNzI2MjdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zODU5YjU5N2I2MmYwOGVlNjlhYmNiMzQyNTlkYWVkMWE1OTU3MDY1ZDQ0YjExYzhjZGM5ZWMzNmM2MmFkODQ3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9dmlkZW8lMkZtcDQifQ.cpigDV8bLboQmQ1Bz94awA3UAPtcWpQ9CSeWOkBx1Pg" controls="controls" muted="muted" class="d-block rounded-bottom-2 border-top width-fit" style="max-height:640px; min-height: 200px">
+
+  </video>
+</details>
+
+<h2 dir="auto">自查清单</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> pre-commit 通过（未跳过）</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> <code class="notranslate">pnpm typecheck</code> 通过</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> <code class="notranslate">pnpm exec biome ci .</code> 通过（本地，CI 同款命令）</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> <code class="notranslate">pnpm deps:check</code> 通过</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 定向 vitest 通过：reflow / cache / build-cache / cache-manage / layout-translate-lifecycle 共 70 项</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 全量 <code class="notranslate">pnpm test --maxWorkers=2 --testTimeout=30000</code>：2583 通过、10 跳过；本地另有 174 项 React 渲染用例因环境报 <code class="notranslate">act is not a function</code> 失败——已在基线 commit（ecf14d84a）用同一 node_modules 复现相同失败，属本地 React 解析问题、与本分支无关（与 <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6256167292" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/968" data-hovercard-type="pull_request" data-hovercard-url="/poco-ai/Agentero/pull/968/hovercard" href="https://github.com/poco-ai/Agentero/pull/968">#968</a> checklist 记录的本地/CI 差异同类；以 CI 两个测试分片为准）</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 文案已走 <code class="notranslate">t()</code> 并同步 zh-CN；<code class="notranslate">docs/frontend/translate.md</code> 已更新，RFC <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6257053066" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/975" data-hovercard-type="issue" data-hovercard-url="/poco-ai/Agentero/issues/975/hovercard" href="https://github.com/poco-ai/Agentero/issues/975">#975</a> 已同步收敛方案</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> <code class="notranslate">pnpm tauri dev</code> 手工验收：冷/热缓存命中、隐藏/恢复零重建、缓存清理、损坏回退</li>
+</ul>
+
+<hr>
+<div class="markdown-alert markdown-alert-note" dir="auto"><p class="markdown-alert-title" dir="auto"><svg data-component="Octicon" class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Note</p><p dir="auto"><strong>Medium Risk</strong><br>
+Touches the core PDF translation/reflow pipeline (disk I/O, cache invalidation, preview engine lifetime) and the main viewer render path; regressions could affect correctness, performance, or stuck previews, though behavior is gated by settings and covered by new tests.</p>
+<p dir="auto"><strong>Overview</strong><br>
+Adds <strong>two-tier persistent reflow caches</strong> under the app cache directory: per-page <strong>character IR</strong> (<code class="notranslate">cacheReflowIr</code>, default on) and optional <strong>finished translated PDF</strong> (<code class="notranslate">cacheReflowFinal</code>, default off, ~25 MB/paper). Keys tie to PDF/layout hashes, translation content, fonts, and pipeline versions; partial reads, best-effort writes, and pruning cap disk use. <strong>Settings → Translate</strong> exposes both switches; <strong>About</strong> shows usage, opens the cache folder, and clears <code class="notranslate">reflow-ir</code> / <code class="notranslate">reflow-build</code> (fonts untouched). Tauri gains <code class="notranslate">$APPCACHE</code> open and <code class="notranslate">fs:allow-rename</code> for atomic cache writes.</p>
+<p dir="auto">After a full build, the viewer registers the translated PDF as a <strong>hidden document</strong> and draws translation pages through the same <strong><code class="notranslate">AgenteroRenderLayer</code></strong> as the source (zoom/DPR-aware), with per-page rasters only as a streaming fallback.</p>
+<p dir="auto">Full-document translate UI switches from <strong>clear</strong> to <strong>hide/show</strong>: overlays drop without discarding translation or reflow state; toolbar and per-page tags restore visibility without re-requesting translation. <code class="notranslate">pdfBytes</code> / <code class="notranslate">pdfCacheBytes</code> feed IR cache keying so keys do not depend on engine-transferred buffers.</p>
+<p dir="auto">Backend and bindings add <code class="notranslate">cacheReflowIr</code> / <code class="notranslate">cacheReflowFinal</code>; docs and i18n describe cache semantics and diagnostics (<code class="notranslate">pdf.reflow.prepare.cache</code>, <code class="notranslate">pdf.reflow.buildCache</code>, etc.).</p>
+<p dir="auto"><sup>Reviewed by <a href="https://cursor.com/bugbot" rel="nofollow">Cursor Bugbot</a> for commit <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/poco-ai/Agentero/commit/4d92f7ee924807f764e2784d6dac4c37b548fe55/hovercard" href="https://github.com/poco-ai/Agentero/commit/4d92f7ee924807f764e2784d6dac4c37b548fe55"><tt>4d92f7e</tt></a>. Configure <a href="https://www.cursor.com/dashboard/bugbot" rel="nofollow">here</a>.</sup></p>
+</div>
+</div></details><details class="github-row slide-enter flex flex-col" style="--enter-stage:2"><summary class="flex items-center gap-4 lt-sm:gap-2 cursor-pointer [&amp;::-webkit-details-marker]:hidden"><div class="flex-none relative"><img class="size-11 lt-sm:size-10 border mt-0.2 border-gray-100 dark:border-gray-800
+            rounded-full transform-scale-108" src="https://github.com/ffy6511.png" alt="ffy6511/fstack"></div><div class="flex-1 flex justify-between items-center gap-2 min-w-0"><div class="flex flex-col gap-0.5 min-w-0"><a class="op-60 no-underline hover:op-100 github-underline op-100! flex items-center gap-1.5 text-4.4 lt-sm:text-3.9" href="https://github.com/ffy6511/fstack/pull/2" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank"><span u-i-bx-git-merge class="text-purple-500 dark:text-purple-400 size-4.5 lt-sm:size-4 shrink-0"></span><span class="truncate">feat(research): add paper-find, sota-compare, paper-deep-read skills</span></a><div class="flex items-center text-sm lt-sm:text-3.2"><a class="op-60 no-underline hover:op-100 op-transition truncate" href="https://github.com/ffy6511/fstack" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank">ffy6511/fstack</a></div></div><div class="shrink-0 flex flex-col items-end gap-0.6"><a class="op-60 no-underline hover:op-100 github-underline op-100! font-mono text-4.2 lt-sm:text-3.6" href="https://github.com/ffy6511/fstack/pull/2" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank"><span>#2</span></a><time class="op-60 text-sm lt-sm:text-3.2" datetime="2026-11-07T07:51:33Z" title="2026-11-07T07:51:33Z">Nov 7</time></div></div></summary><div class="prose
+      [&amp;.prose&gt;:first-child]:mt-[1.6em] [&amp;.prose&gt;:last-child]:mb-[1.25em]
+      [&amp;.prose_h1]:text-1em [&amp;.prose_h1]:lt-sm:text-sm
+      [&amp;.prose_h2]:text-1em [&amp;.prose_h2]:lt-sm:text-sm
+      [&amp;.prose_h3]:text-1em [&amp;.prose_h3]:lt-sm:text-sm
+      [&amp;.prose_h4]:text-1em [&amp;.prose_h4]:lt-sm:text-sm
+      [&amp;.prose_h5]:text-1em [&amp;.prose_h5]:lt-sm:text-sm
+      [&amp;.prose_h5_a]:text-[0.875em]
+      [&amp;.prose_li]:lt-sm:text-sm"><h2 dir="auto">原因</h2>
+
+<ul dir="auto">
+<li>当前做法：论文相关的查找、SOTA 对比、精读没有本仓库的 skill 约定，每次靠 agent 临时选工具，选源口径不一致，也不接 alphaXiv 订阅。</li>
+<li>不足之处：没有统一的三步分层（找 → 比 → 读），配额容易被全文读取浪费；结果无法直接交接给 <code class="notranslate">obsidian/paper-md-ingest</code> 落盘。</li>
+</ul>
+<h2 dir="auto">上游参考</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>来源</th>
+<th>链接</th>
+<th>解决的问题</th>
+<th>采纳部分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>huggingface/pwc-cli</td>
+<td><a href="https://github.com/huggingface/pwc-cli">https://github.com/huggingface/pwc-cli</a></td>
+<td>Papers With Code 目录的 CLI/Skill/MCP 形态</td>
+<td>MCP 工具分组与参数命名</td>
+</tr>
+<tr>
+<td>alphaXiv MCP 文档</td>
+<td><a href="https://www.alphaxiv.org/docs/mcp" rel="nofollow">https://www.alphaxiv.org/docs/mcp</a></td>
+<td>全文读取、页级引用、配额模型</td>
+<td>工具选型与 quota 约束</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">来源标注：<code class="notranslate">skills/research/README.md</code></p>
+<h2 dir="auto">归属位置</h2>
+<ul dir="auto">
+<li>路径：<code class="notranslate">skills/research/</code></li>
+<li>补充方向：核对理解 / 交付</li>
+<li>变更类型：新增</li>
+</ul>
+<h2 dir="auto">使用方式</h2>
+<p dir="auto"><strong>Skill</strong> —— 使用者会输入的提示词：</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="$paper-find 找 5 篇 2025 年以后关于 code agent 评测的论文
+$sota-compare SWE-Bench Pro 现在谁最强
+$paper-deep-read 精读 arXiv 2503.xxxxx"><pre class="notranslate"><code class="notranslate">$paper-find 找 5 篇 2025 年以后关于 code agent 评测的论文
+$sota-compare SWE-Bench Pro 现在谁最强
+$paper-deep-read 精读 arXiv 2503.xxxxx
+</code></pre></div>
+<p dir="auto"><strong>自动化</strong> —— 需要预先配置的内容与执行后的作用：</p>
+<ul dir="auto">
+<li>前置条件：MCP 服务 <code class="notranslate">pwc</code>（匿名）与 <code class="notranslate">alphaxiv</code>（需要 <code class="notranslate">ALPHAXIV_API_KEY</code>）已在 harness 中注册</li>
+<li>执行时机：用户显式调用</li>
+<li>产出物：候选论文表 / SOTA 横向对比表 / 带页码引用的精读笔记</li>
+</ul>
+<h2 dir="auto">调整与取舍</h2>
+<ul dir="auto">
+<li>保留：三个 skill 按触发场景切分（找 / 比 / 读），不按 API 切分</li>
+<li>移除：组级共用 <code class="notranslate">preferences.example.toml</code>，改为每个 skill 一份，保证目录可单独拷贝或软链</li>
+<li>调整：密钥在 skill 中只出现通用变量名 <code class="notranslate">ALPHAXIV_API_KEY</code>，本机 harness 的注入细节留在 harness 侧适配层，不进仓库</li>
+</ul>
+<h2 dir="auto">合并前检查</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 目标分组 <code class="notranslate">README.md</code> 中的清单已更新（根 README 分组表 + <code class="notranslate">skills/research/README.md</code>）</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> <code class="notranslate">npx prettier --check .</code> 通过（<code class="notranslate">skills/research</code> 全部通过；仓库其余 94 个文件在 main 上原本就不通过，不在本 PR 范围）</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 已提交 <code class="notranslate">preferences.example.toml</code>，真实的 <code class="notranslate">preferences.toml</code> 未进入 git（<code class="notranslate">.gitignore</code> 已有 <code class="notranslate">**/preferences.toml</code>）</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 来源标注已写入评审人可找到的位置（组 README）</li>
+</ul>
+
+<hr>
+<div class="markdown-alert markdown-alert-note" dir="auto"><p class="markdown-alert-title" dir="auto"><svg data-component="Octicon" class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Note</p><p dir="auto"><strong>Low Risk</strong><br>
+Documentation and agent skill definitions only; no runtime code, auth logic, or data paths change beyond MCP usage instructions.</p>
+<p dir="auto"><strong>Overview</strong><br>
+Adds a new <strong><code class="notranslate">skills/research</code></strong> skill group and documents it in the root README so agents can follow a <strong>find → compare → deep-read</strong> workflow for papers instead of ad-hoc MCP tool use.</p>
+<p dir="auto"><strong><code class="notranslate">paper-find</code></strong> defines PwC-first shortlisting (5–10 rows with rationale), alphaXiv <code class="notranslate">discover_papers</code> only when recall is thin, arXiv dedup rules, and quota awareness. <strong><code class="notranslate">sota-compare</code></strong> is PwC-only leaderboard reads with metric filters, a comparison table, and stale-date callouts. <strong><code class="notranslate">paper-deep-read</code></strong> batches alphaXiv <code class="notranslate">answer_pdf_queries</code>, optional highlights via <code class="notranslate">get_paper_notes</code>, selective GitHub file reads, and five-section notes with page-level citations and verification boundaries.</p>
+<p dir="auto">Each skill ships <strong><code class="notranslate">agents/openai.yaml</code></strong> and its own <strong><code class="notranslate">preferences.example.toml</code></strong> (MCP server names and <code class="notranslate">ALPHAXIV_API_KEY</code> env var only—no secrets in git). Finished outputs are handed to <strong><code class="notranslate">$paper-md-ingest</code></strong>; this group does not write <code class="notranslate">papers/</code> itself.</p>
+<p dir="auto"><sup>Reviewed by <a href="https://cursor.com/bugbot" rel="nofollow">Cursor Bugbot</a> for commit <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ffy6511/fstack/commit/f05a87ca06206e9f61c878f5dd0bc4e8a46e1305/hovercard" href="https://github.com/ffy6511/fstack/commit/f05a87ca06206e9f61c878f5dd0bc4e8a46e1305"><tt>f05a87c</tt></a>. Configure <a href="https://www.cursor.com/dashboard/bugbot" rel="nofollow">here</a>.</sup></p>
+</div>
+</div></details><details class="github-row slide-enter flex flex-col" style="--enter-stage:3"><summary class="flex items-center gap-4 lt-sm:gap-2 cursor-pointer [&amp;::-webkit-details-marker]:hidden"><div class="flex-none relative"><img class="size-11 lt-sm:size-10 border mt-0.2 border-gray-100 dark:border-gray-800
+            rounded-lg" src="https://github.com/poco-ai.png" alt="poco-ai/Agentero"></div><div class="flex-1 flex justify-between items-center gap-2 min-w-0"><div class="flex flex-col gap-0.5 min-w-0"><a class="op-60 no-underline hover:op-100 github-underline op-100! flex items-center gap-1.5 text-4.4 lt-sm:text-3.9" href="https://github.com/poco-ai/Agentero/pull/964" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank"><span u-i-bx-git-merge class="text-purple-500 dark:text-purple-400 size-4.5 lt-sm:size-4 shrink-0"></span><span class="truncate">feat(editor): add inline Markdown source mode</span></a><div class="flex items-center text-sm lt-sm:text-3.2"><a class="op-60 no-underline hover:op-100 op-transition truncate" href="https://github.com/poco-ai/Agentero" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank">poco-ai/Agentero</a></div></div><div class="shrink-0 flex flex-col items-end gap-0.6"><a class="op-60 no-underline hover:op-100 github-underline op-100! font-mono text-4.2 lt-sm:text-3.6" href="https://github.com/poco-ai/Agentero/pull/964" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank"><span>#964</span></a><time class="op-60 text-sm lt-sm:text-3.2" datetime="2026-11-07T04:41:05Z" title="2026-11-07T04:41:05Z">Nov 7</time></div></div></summary><div class="prose
+      [&amp;.prose&gt;:first-child]:mt-[1.6em] [&amp;.prose&gt;:last-child]:mb-[1.25em]
+      [&amp;.prose_h1]:text-1em [&amp;.prose_h1]:lt-sm:text-sm
+      [&amp;.prose_h2]:text-1em [&amp;.prose_h2]:lt-sm:text-sm
+      [&amp;.prose_h3]:text-1em [&amp;.prose_h3]:lt-sm:text-sm
+      [&amp;.prose_h4]:text-1em [&amp;.prose_h4]:lt-sm:text-sm
+      [&amp;.prose_h5]:text-1em [&amp;.prose_h5]:lt-sm:text-sm
+      [&amp;.prose_h5_a]:text-[0.875em]
+      [&amp;.prose_li]:lt-sm:text-sm"><h2 dir="auto">摘要</h2>
+<p dir="auto">实现 <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6254123997" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/952" data-hovercard-type="issue" data-hovercard-url="/poco-ai/Agentero/issues/952/hovercard" href="https://github.com/poco-ai/Agentero/issues/952">#952</a> 的 Phase 1 与 Phase 2：在同一个 Markdown 面板内通过可重绑的 <code class="notranslate">⌘/</code> / <code class="notranslate">Ctrl+/</code> 切换渲染视图与可编辑源码视图，并补齐源码原文持久化、高亮、查找替换、切回渲染与性能优化。</p>
+<p dir="auto"><span class="issue-keyword tooltipped tooltipped-se" aria-label="This pull request closes issue #952.">Closes</span> <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6254123997" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/952" data-hovercard-type="issue" data-hovercard-url="/poco-ai/Agentero/issues/952/hovercard" href="https://github.com/poco-ai/Agentero/issues/952">#952</a></p>
+<h2 dir="auto">类型</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> feat：新功能</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Incomplete task"> fix：修复</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> ui：界面</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Incomplete task"> refactor</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Incomplete task"> docs</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Incomplete task"> chore / ci / test</li>
+</ul>
+<h2 dir="auto">场景</h2>
+<ul dir="auto">
+<li>源码视图直接保存原文，复用自动保存、<code class="notranslate">⌘S</code>、保存冲突、外部改盘、标签/窗口关闭刷新与失败保留逻辑。</li>
+<li>切换源码与渲染视图时保留光标和视口位置；切回渲染后更新渲染文档，并继续用同一套持久化路径。</li>
+<li>支持 Markdown/GFM、YAML frontmatter、表格、公式与常见围栏语言高亮；命令面板和工具栏均可切换。</li>
+<li>CodeMirror 原生查找、替换和全部替换在源码模式下生效；源码与渲染各自保留撤销历史。</li>
+<li>未修改源码时复用现有投影；修改后全量解析并只替换变化的顶层范围。10k、50k、200k 字符编辑退出渲染的基准分别为 96 ms、175 ms、769 ms。</li>
+<li>当前行从行号到正文连续高亮；折叠控件使用固定 SVG 几何，展开与折叠只改变旋转方向。</li>
+</ul>
+<h2 dir="auto">截图</h2>
+<a target="_blank" rel="noopener noreferrer" href="https://private-user-images.githubusercontent.com/149462471/698274122-9f5e9b30-4360-4a23-951d-b6fccc9f599a.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQxNTkwODcsIm5iZiI6MTc5NDE1ODc4NywicGF0aCI6Ii8xNDk0NjI0NzEvNjk4Mjc0MTIyLTlmNWU5YjMwLTQzNjAtNGEyMy05NTFkLWI2ZmNjYzlmNTk5YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwOFQxNzI2MjdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iNWQ4OTdjYmEzMTg1NGZiZTNlN2UxOTYwMWRjZjQ0ODM2NDI4ZjFkZjk5ZGFjZDQ2MzAyMjE5NGI3M2NkZGU0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.sdUCm1lcRuNSu5TVIx8GfZbUh1eCH3AtHMYVfX3MFoI"><img width="1721" height="960" alt="image" src="https://private-user-images.githubusercontent.com/149462471/698274122-9f5e9b30-4360-4a23-951d-b6fccc9f599a.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQxNTkwODcsIm5iZiI6MTc5NDE1ODc4NywicGF0aCI6Ii8xNDk0NjI0NzEvNjk4Mjc0MTIyLTlmNWU5YjMwLTQzNjAtNGEyMy05NTFkLWI2ZmNjYzlmNTk5YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwOFQxNzI2MjdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iNWQ4OTdjYmEzMTg1NGZiZTNlN2UxOTYwMWRjZjQ0ODM2NDI4ZjFkZjk5ZGFjZDQ2MzAyMjE5NGI3M2NkZGU0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.sdUCm1lcRuNSu5TVIx8GfZbUh1eCH3AtHMYVfX3MFoI" style="max-width: 100%; height: auto; max-height: 960px;; aspect-ratio: 1721 / 960; background-color: var(--bgColor-muted); border-radius: 6px" class="js-gh-image-fallback"></a>
+如图所示, 右侧为源码模式. 支持正确渲染显示代码块,标题等 md 格式, 便于源码模式阅读. 同时复用 block 序号, 在左侧显示类似 cursor 的行号索引, 支持展开/收缩代码块与标题等 block.
+<h2 dir="auto">Demo（feat 必填）</h2>
+<details open="" class="details-reset border rounded-2">
+  <summary class="tmp-px-3 py-2">
+    <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-device-camera-video">
+    <path d="M16 3.75v8.5a.75.75 0 0 1-1.136.643L11 10.575v.675A1.75 1.75 0 0 1 9.25 13h-7.5A1.75 1.75 0 0 1 0 11.25v-6.5C0 3.784.784 3 1.75 3h7.5c.966 0 1.75.784 1.75 1.75v.675l3.864-2.318A.75.75 0 0 1 16 3.75Zm-6.5 1a.25.25 0 0 0-.25-.25h-7.5a.25.25 0 0 0-.25.25v6.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-6.5ZM11 8.825l3.5 2.1v-5.85l-3.5 2.1Z"></path>
+</svg>
+    <span class="m-1">demo.mp4</span>
+    <span class="dropdown-caret"></span>
+  </summary>
+
+  <video src="https://private-user-images.githubusercontent.com/149462471/698276546-dc3433e9-886f-4371-839a-dda5f8f285e6.mp4?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQxNTkwODcsIm5iZiI6MTc5NDE1ODc4NywicGF0aCI6Ii8xNDk0NjI0NzEvNjk4Mjc2NTQ2LWRjMzQzM2U5LTg4NmYtNDM3MS04MzlhLWRkYTVmOGYyODVlNi5tcDQ_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwOFQxNzI2MjdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMWYwZWRlNGM0MWU1NTMwZmNmNDMzNGFmYWZhNGY5ZWM1YzVjYTRkYThiZjIzN2YzOGRhNzdjMWZjZGJiZGJmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9dmlkZW8lMkZtcDQifQ.mxVUF33-G278ibuED8loYxvwlyTvrA3oIgWcsizc8fQ" data-canonical-src="https://private-user-images.githubusercontent.com/149462471/698276546-dc3433e9-886f-4371-839a-dda5f8f285e6.mp4?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQxNTkwODcsIm5iZiI6MTc5NDE1ODc4NywicGF0aCI6Ii8xNDk0NjI0NzEvNjk4Mjc2NTQ2LWRjMzQzM2U5LTg4NmYtNDM3MS04MzlhLWRkYTVmOGYyODVlNi5tcDQ_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwOFQxNzI2MjdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMWYwZWRlNGM0MWU1NTMwZmNmNDMzNGFmYWZhNGY5ZWM1YzVjYTRkYThiZjIzN2YzOGRhNzdjMWZjZGJiZGJmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9dmlkZW8lMkZtcDQifQ.mxVUF33-G278ibuED8loYxvwlyTvrA3oIgWcsizc8fQ" controls="controls" muted="muted" class="d-block rounded-bottom-2 border-top width-fit" style="max-height:640px; min-height: 200px">
+
+  </video>
+</details>
+
+<h2 dir="auto">自查清单</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 本地 pre-commit 通过（未使用 <code class="notranslate">--no-verify</code>）</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 已运行 <code class="notranslate">pnpm typecheck</code> 与 Biome 检查</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Incomplete task"> CI 全绿</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> UI 文案已走 <code class="notranslate">t()</code> 并同步 <code class="notranslate">zh-CN</code> 翻译</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 相关文档已更新</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 手动验证：</li>
+</ul>
+<blockquote>
+<p dir="auto">后续 issue: <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6255344732" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/966" data-hovercard-type="issue" data-hovercard-url="/poco-ai/Agentero/issues/966/hovercard" href="https://github.com/poco-ai/Agentero/issues/966">#966</a>  <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6255231769" data-permission-text="Title is private" data-url="https://github.com/poco-ai/Agentero/issues/965" data-hovercard-type="issue" data-hovercard-url="/poco-ai/Agentero/issues/965/hovercard" href="https://github.com/poco-ai/Agentero/issues/965">#965</a></p>
+</blockquote>
+
+<hr>
+<div class="markdown-alert markdown-alert-note" dir="auto"><p class="markdown-alert-title" dir="auto"><svg data-component="Octicon" class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Note</p><p dir="auto"><strong>Medium Risk</strong><br>
+Touches core Markdown save/reload and tab-close flows; incorrect handling could lose edits or write stale source, though conflicts and flush-on-close mitigate this.</p>
+<p dir="auto"><strong>Overview</strong><br>
+Adds an <strong>inline Markdown source mode</strong> so notes can switch between Plate rendering and a <strong>CodeMirror</strong> source editor in the same panel (<code class="notranslate">⌘/</code> / <code class="notranslate">Ctrl+/</code>, toolbar, command palette; rebindable under <strong>Settings → Shortcuts → Editor</strong>).</p>
+<p dir="auto"><strong>Persistence and switching:</strong> Saves <strong>raw source text</strong> while in source mode (line endings preserved) and uses the existing autosave, conflict checks, and external reload paths. Returning to rendered view <strong>re-parses</strong> when needed and applies <strong><code class="notranslate">applySourceProjection</code></strong> to patch only changed top-level blocks; caret/viewport block alignment uses new source-line helpers. Source mode pauses image asset GC until back in rendered view.</p>
+<p dir="auto"><strong>Shell integration:</strong> Per-tab <strong><code class="notranslate">markdown-editor-registry</code></strong> handles toggles and <strong>flushes pending source saves</strong> before tab close or window exit; inactive tabs with dirty source auto-flush. Dock tab close routes through workspace actions instead of immediate panel removal. Dirty markdown tabs stay mounted for keep-alive when evicted.</p>
+<p dir="auto"><strong>Dependencies and docs:</strong> Adds CodeMirror Markdown/YAML/search and Lezer markdown packages; updates frontend docs (source view behavior, data flow) and i18n strings. Vitest covers source persistence, line endings, block anchors, and shortcut resolution.</p>
+<p dir="auto"><sup>Reviewed by <a href="https://cursor.com/bugbot" rel="nofollow">Cursor Bugbot</a> for commit <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/poco-ai/Agentero/commit/404b32140ded0cfc1e964cdc2ca114a9cd13beb5/hovercard" href="https://github.com/poco-ai/Agentero/commit/404b32140ded0cfc1e964cdc2ca114a9cd13beb5"><tt>404b321</tt></a>. Configure <a href="https://www.cursor.com/dashboard/bugbot" rel="nofollow">here</a>.</sup></p>
+</div>
+</div></details><details class="github-row slide-enter flex flex-col" style="--enter-stage:4"><summary class="flex items-center gap-4 lt-sm:gap-2 cursor-pointer [&amp;::-webkit-details-marker]:hidden"><div class="flex-none relative"><img class="size-11 lt-sm:size-10 border mt-0.2 border-gray-100 dark:border-gray-800
             rounded-full transform-scale-108" src="https://github.com/ffy6511.png" alt="ffy6511/fstack"></div><div class="flex-1 flex justify-between items-center gap-2 min-w-0"><div class="flex flex-col gap-0.5 min-w-0"><a class="op-60 no-underline hover:op-100 github-underline op-100! flex items-center gap-1.5 text-4.4 lt-sm:text-3.9" href="https://github.com/ffy6511/fstack/pull/1" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank"><span u-i-bx-git-merge class="text-purple-500 dark:text-purple-400 size-4.5 lt-sm:size-4 shrink-0"></span><span class="truncate">feat(dev): add statechart skill</span></a><div class="flex items-center text-sm lt-sm:text-3.2"><a class="op-60 no-underline hover:op-100 op-transition truncate" href="https://github.com/ffy6511/fstack" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank">ffy6511/fstack</a></div></div><div class="shrink-0 flex flex-col items-end gap-0.6"><a class="op-60 no-underline hover:op-100 github-underline op-100! font-mono text-4.2 lt-sm:text-3.6" href="https://github.com/ffy6511/fstack/pull/1" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank"><span>#1</span></a><time class="op-60 text-sm lt-sm:text-3.2" datetime="2026-11-06T05:43:09Z" title="2026-11-06T05:43:09Z">Nov 6</time></div></div></summary><div class="prose
       [&amp;.prose&gt;:first-child]:mt-[1.6em] [&amp;.prose&gt;:last-child]:mb-[1.25em]
       [&amp;.prose_h1]:text-1em [&amp;.prose_h1]:lt-sm:text-sm
@@ -212,7 +497,7 @@ const navHighlight = true;
 <li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 新增文件与 <code class="notranslate">skills/dev/README.md</code> 已通过 prettier 检查</li>
 <li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 未引入本机配置，无 <code class="notranslate">preferences.example.toml</code> 需求</li>
 <li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> 来源标注已写入评审人可找到的位置</li>
-</ul></div></details><div class="prose flex flex-col items-center mx-a op-50 text-center text-3.75! lt-sm:text-sm!"><hr class="mt-3em!"><p class="flex lt-sm:flex-col items-center my-0! lt-sm:my-1.5!"><span>Last fetched: <time class="inline-block text-[var(--fg-deeper)]" datetime="2026-11-06T09:04:02.238Z" title="2026-11-06T09:04:02.238Z">Nov 6, 2026</time></span></p></div></div></div><!-- Share --><footer class="slide-enter animate-delay-1000! prose mx-auto mt-8 print:hidden"><br><span class="font-mono op-50">&gt; </span><a class="op-60 no-underline hover:op-100 font-mono op-50!" href="/">cd ..</a></footer><!-- Comments --></main><!-- Footer --><footer class="slide-enter animate-delay-1600! px-7 mt-auto mb-8"><div class="prose mx-auto op-50"><div class="flex lt-sm:flex-col items-center text-sm whitespace-nowrap"><span>© 2026 Junhao Zhuo</span><span class="lt-sm:hidden">&nbsp;|&nbsp;</span><span>Powered by <a class="op-60 no-underline hover:op-100 op-100! color-[--fg]!" href="https://github.com/lin-stephanie/astro-antfustyle-theme" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank">Astro AntfuStyle Theme</a></span></div></div></footer><button id="to-top-button" class="z-50 fixed right-5 bottom-6
+</ul></div></details><div class="prose flex flex-col items-center mx-a op-50 text-center text-3.75! lt-sm:text-sm!"><hr class="mt-3em!"><p class="flex lt-sm:flex-col items-center my-0! lt-sm:my-1.5!"><span>Last fetched: <time class="inline-block text-[var(--fg-deeper)]" datetime="2026-11-08T17:26:54.376Z" title="2026-11-08T17:26:54.376Z">Nov 8, 2026</time></span></p></div></div></div><!-- Share --><footer class="slide-enter animate-delay-1000! prose mx-auto mt-8 print:hidden"><br><span class="font-mono op-50">&gt; </span><a class="op-60 no-underline hover:op-100 font-mono op-50!" href="/">cd ..</a></footer><!-- Comments --></main><!-- Footer --><footer class="slide-enter animate-delay-1600! px-7 mt-auto mb-8"><div class="prose mx-auto op-50"><div class="flex lt-sm:flex-col items-center text-sm whitespace-nowrap"><span>© 2026 Junhao Zhuo</span><span class="lt-sm:hidden">&nbsp;|&nbsp;</span><span>Powered by <a class="op-60 no-underline hover:op-100 op-100! color-[--fg]!" href="https://github.com/lin-stephanie/astro-antfustyle-theme" aria-label="Open in new tab" rel="noopener noreferrer" target="_blank">Astro AntfuStyle Theme</a></span></div></div></footer><button id="to-top-button" class="z-50 fixed right-5 bottom-6
     w-10 h-10 rounded-full
     op-0 pointer-events-none op-transition
     lt-lgp:op-50! lt-lgp:bg-#8883 lt-lgp:dark:bg-#8886 lt-lgp:pointer-events-auto!
